@@ -1,0 +1,16 @@
+[package]
+name = "codex-tabs"
+version = "2.0.0"
+edition = "2021"
+license = "MIT"
+description = "A lightweight tabbed macOS workspace for Codex CLI sessions and local conversation history."
+rust-version = "1.74"
+
+[dependencies]
+libc = "=0.2.177"
+
+[profile.release]
+opt-level = "s"
+lto = true
+codegen-units = 1
+strip = true
